@@ -4,9 +4,15 @@ A web app that gives an indicative Coronary Artery Disease (CAD) score and plain
 
 > **Status: prototype.** The score currently comes from a placeholder weighted formula (age and cortisol), not a trained model or a clinical formula. A machine learning model trained on NHANES data is planned.
 
+Requirements
+Python 3.9 or newer (built and tested on 3.13)
+Flask 3.0 or newer (the only package to install right now: pip install flask)
+
+Planned for the ML stage: pandas, numpy, scikit-learn, joblib and SHAP.
+
 ## Run it locally
 ```bash
-pip install -r requirements.txt
+pip install flask
 python app.py
 ```
 Open http://127.0.0.1:5000
